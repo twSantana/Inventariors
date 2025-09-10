@@ -1,4 +1,4 @@
-# Inventariors
+# Inventariors CBM
 Aplicação para um sistema de inventariado
 
 
